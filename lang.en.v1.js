@@ -192,9 +192,6 @@ I18n.add("en", {
   "OBS に<b>もう 1 つ</b>ブラウザソースを追加し、URL を<b>末尾が /chat のチャット画面</b>（<code>https://ccfolia.com/rooms/{ルームID}/chat</code>）にして、チャットウィンドウメーカーの CSS を貼ります。ログインは共通なので、入り直す必要はありません。":
     "Add <b>another</b> browser source in OBS with <b>the chat screen ending in /chat</b> as its URL (<code>https://ccfolia.com/rooms/{room ID}/chat</code>) and paste the Chat Window Maker's CSS. The login is shared, so there is no need to log in again.",
   "ダイスの窓を、メッセージボックスの上や横（立ち絵のない側）に置きます。": "Place the dice window above or beside the message box (on the side without the portrait).",
-  "GM が 1 人で、台詞ごとに立ち絵を出したいとき（シナリオテキストメーカーと組み合わせる）": "When a lone GM wants a portrait for each line (with the Scenario Text Maker)",
-  "メッセージボックスに出る立ち絵は、<b>発言したキャラクターの立ち絵</b>です。GM が NPC や PC の台詞をまとめて送るときに、台詞ごとに立ち絵を切り替えたいなら、<a href=\"https://shiki365.github.io/scenario-text-maker/\">シナリオテキストメーカー</a>が使えます。台本を貼って、話し手ごとに立ち絵を登録すると、ココフォリアの「シナリオテキスト」としてまとめて読み込めます。一覧から送るだけで、このツールで作ったデザインのメッセージボックスに、そのキャラの立ち絵が出ます。":
-    "The message box shows <b>the portrait of the character who spoke</b>. If a GM sends NPC and PC lines in bulk and wants the portrait to change with each line, the <a href=\"https://shiki365.github.io/scenario-text-maker/\">Scenario Text Maker</a> can help. Paste a script and register a portrait for each speaker, and it imports them into CCFOLIA as \"Scenario texts\" all at once. Send one from the list and that character's portrait appears in the message box you designed here.",
   "うまく映らないとき": "Troubleshooting",
   "<b>何も映らない</b> → ソースを読み込み直したあとに発言があったか、ログインしているかを確かめてください。CSS を消すとルームの画面が見えるはずです。":
     "<b>Nothing is shown</b> → check that someone spoke after the source reloaded and that you are logged in. Removing the CSS should show the room screen.",
@@ -207,8 +204,8 @@ I18n.add("en", {
   "OBS は自分の PC のフォントで表示するので、<b>OBS を動かす PC にも同じフォントを入れてください</b>。入っていないと、ふつうのゴシック体になります。":
     "OBS draws with the fonts of its own PC, so <b>install the same font on the PC that runs OBS</b>. Otherwise a plain sans-serif font is used.",
   "このツールについて": "About this tool",
-  "マシュマロでいただいた「メインの吹き出しも自由にデザインしたい」という声から作りました。ダイスの結果や秘匿チャットを映すなら、姉妹ツールの<a href=\"https://shiki365.github.io/chat-window-maker/\">チャットウィンドウメーカー</a>、GM が 1 人でも台詞ごとに立ち絵を出せる<a href=\"https://shiki365.github.io/scenario-text-maker/\">シナリオテキストメーカー</a>もどうぞ。「こんなツールがほしい」「ここが使いにくい」といった声も、<a href=\"https://marshmallow-qa.com/jisg2c3imbza76d\">マシュマロ</a>からお気軽にどうぞ。":
-    "Made from a Marshmallow request: \"I want to design the main speech box freely too.\" To show dice results and secret chats, try the sister tool <a href=\"https://shiki365.github.io/chat-window-maker/\">Chat Window Maker</a>, and for a portrait on every line even with a lone GM, the <a href=\"https://shiki365.github.io/scenario-text-maker/\">Scenario Text Maker</a>. Ideas such as \"I want a tool like this\" or \"this part is hard to use\" are welcome through <a href=\"https://marshmallow-qa.com/jisg2c3imbza76d\">Marshmallow</a> (in Japanese, but English is fine).",
+  "マシュマロでいただいた「メインの吹き出しも自由にデザインしたい」という声から作りました。ダイスの結果や秘匿チャットを映すなら、姉妹ツールの<a href=\"https://shiki365.github.io/chat-window-maker/\">チャットウィンドウメーカー</a>もどうぞ。「こんなツールがほしい」「ここが使いにくい」といった声も、<a href=\"https://marshmallow-qa.com/jisg2c3imbza76d\">マシュマロ</a>からお気軽にどうぞ。":
+    "Made from a Marshmallow request: \"I want to design the main speech box freely too.\" To show dice results and secret chats, try the sister tool <a href=\"https://shiki365.github.io/chat-window-maker/\">Chat Window Maker</a>. Ideas such as \"I want a tool like this\" or \"this part is hard to use\" are welcome through <a href=\"https://marshmallow-qa.com/jisg2c3imbza76d\">Marshmallow</a> (in Japanese, but English is fine).",
   "ブラウザだけで動く無料ツールです。作った CSS は自由に使えます。": "A free tool that runs in your browser. Use the CSS you make freely.",
   "ココフォリアの画面の作りが変わると、表示が崩れることがあります。いずれのサービスとも関係のない<strong>非公式</strong>のツールです。":
     "If CCFOLIA's page changes, the display may break. It is an <strong>unofficial</strong> tool, not connected with any service.",
